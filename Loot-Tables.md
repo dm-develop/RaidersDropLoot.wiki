@@ -34,4 +34,7 @@ followed by a list of all possible drops currently implemented in the mod.
 
 # A look behind the curtain (useful for other modders)
 The entries in the .cfg file are parsed by Melon Loader using the [Tomlet](https://github.com/SamboyCoding/Tomlet) TOML library and the processed within the [ConfigManager.cs](https://github.com/dm-develop/RaidersDropLoot/blob/main/ConfigManager.cs) class of the mod.
-When the game is loaded, Melon Loader reads the config file and pr
+To do this, we need to create a MelonPreferences_Category and within that create a MelonPreferences_Entry<SerialisiableLootTable> for each raider type.
+
+When the game is loaded, Melon Loader reads the config file and we parse the results back to our internal LootTable type (via SerialisiableLootTable, due to the parsing limitations of TOML).
+We can then use our own data format internally to modify drop rates for each raider.

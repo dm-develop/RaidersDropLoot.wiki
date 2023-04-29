@@ -10,3 +10,8 @@ Follow their [installation instructions](https://melonwiki.xyz/#/?id=automated-i
 After that, copy the RaidersDropLoot.dll to the "Mod" folder in your Farthest frontier folder.
 You can find the latest version fo the mod .dll in the [Releases](https://github.com/dm-develop/RaidersDropLoot/releases/) section of this repository.
 
+# What does the mod do?
+Briefly, the mod is provided with a config file containging loot tables for different raider types.
+Every time a raider dies, loot is rolled from the corresponding loot table.
+
+You can change the loot tables by editing the RaidersDropLoot.cfg file in the "UserData" folder of your Farthest frontier directory.

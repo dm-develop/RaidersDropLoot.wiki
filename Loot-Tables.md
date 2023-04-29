@@ -1,5 +1,5 @@
 # Summary
-The _RaidersDropLoot.cfg_ file contains entries for each raider type, which define drop chances for a list of implemented items, each expressed in percent.
+The _RaidersDropLootConfig.cfg_ file contains entries for each raider type, which define drop chances for a list of implemented items, each expressed in percent.
 So if you want to have a certain raider type always drop a given item, set the value for that item to 100.
 If you want them to never drop that item, set it to 0.
 

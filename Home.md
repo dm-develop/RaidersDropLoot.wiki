@@ -14,6 +14,9 @@ You can find the latest version fo the mod .dll in the [Releases](https://github
 Briefly, the mod is provided with a config file containging loot tables for different raider types.
 Every time a raider dies, loot is rolled from the corresponding loot table.
 
-You can change the loot tables by editing the RaidersDropLootConfig.cfg file in the "UserData" folder of your Farthest frontier directory.
+ℹ️ You can change the loot tables by editing the RaidersDropLootConfig.cfg file in the "UserData" folder of your Farthest frontier directory.
 
 See [here](Loot-Tables) for more info on the loot system.
+
+# How does the mod work?
+🛠️ Go [here](Mod-architecture) to learn more about the architecture of the mod and how it interacts with the main game.

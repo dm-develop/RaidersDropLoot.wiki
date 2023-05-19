@@ -28,6 +28,5 @@ This is done within the [RaiderPatch](https://github.com/dm-develop/RaidersDropL
 Whenever a raider dies, we check query their loot table and roll for loot.
 This is done within the [LootManager](https://github.com/dm-develop/RaidersDropLoot/blob/main/LootManager.cs) class.
 
-The list of items to spawn determined this way is then fed to the [SpawnManager](https://github.com/dm-develop/RaidersDropLoot/blob/main/LootItemSpawnManager.cs).
-The SpawnManager then instantiates a new copy of the respective resource prefab and crucially also hooks up that new copy with the
-_ResourceManager_ and _WorkBucketManager_ of the main game, so Villagers can pick up the new items etc.
+The list of items to spawn determined this way is then fed to the [SpawnManager](https://github.com/dm-develop/RaidersDropLoot/blob/main/SpawnManager.cs).
+The SpawnManager then instantiates a new copy of the respective resource prefab and crucially also hooks up that new copy with the _WorkBucketManager_ of the main game, so Villagers can pick up the new items etc.

@@ -16,7 +16,7 @@ This is done within the [RaiderPatch](https://github.com/dm-develop/RaidersDropL
 
 # 2. Spawning loot
 Whenever a raider dies, we check query their loot table and roll for loot.
-This is done within the [LootManager](https://github.com/dm-develop/RaidersDropLoot/blob/main/LootManager.cs) class.
+This is done within the [LootManager](https://github.com/dm-develop/RaidersDropLoot/blob/main/LootSystem/LootManager.cs) class.
 
-The list of items to spawn determined this way is then fed to the [ItemManager](https://github.com/dm-develop/RaidersDropLoot/blob/main/ItemManager.cs).
+The list of items to spawn determined this way is then fed to the [ItemManager](https://github.com/dm-develop/RaidersDropLoot/blob/main/LootSystem/ItemManager.cs).
 The ItemManager then adds the requested resources to the raider isntance's stolen item inventory, so the items will be dropped on their death.

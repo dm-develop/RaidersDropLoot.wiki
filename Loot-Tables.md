@@ -41,7 +41,7 @@ The _threshold_ parameters define above which value the adjust goes into effect.
 Each threshold is based on yearly changes.
 So in the example above, if the player has produced more than 10 units of a given resource in the current year, the drop chance of that item would be adjusted downwards by 20% percent points.
 
-
+Finally, the AdjustmentInterval parameter defines how often the player's stockpiles will be checked for loot chance adjustments.
 ***
 
 # A look behind the curtain (useful for other modders)

@@ -2,17 +2,44 @@ The _RaidersDropLootConfig.cfg_ file contains entries for each raider type, whic
 So if you want to have a certain raider type always drop a given item, set the value for that item to 100.
 If you want them to never drop that item, set it to 0.
 
-Each entry also defines how much of the given item to spawn in the dropped resource container, so you can define, for example, that a thief should have a 50% chance to drop 100 gold pieces, the entry for that would look like this:
+Each entry also defines how much of the given item to spawn in the dropped resource container, so you can define, for example, that an Archer should have a 80% chance to drop 10 arrows and a 70% chance to drop their bow, the entry for that would look like this:
 ```TOML
-[RaidersDropLoot.Thief]
-RaiderType = "Thief"
-Table = [
-	{ AmountInBundle = 100, DropRateInPercent = 50, ID = "gold" },
-]
-```
-You can see that the entry gives the name of the raider,
+[[RaidersDropLoot.Archer.Table]]
+AmountInBundle = 10
+BaseDropChanceInPercent = 80
+ID = "arrow"
+IsDynamic = true
 
-ℹ️ Each value is interpreted as the drop chance of the given item in % ℹ️ 
+[[RaidersDropLoot.Archer.Table]]
+AmountInBundle = 1
+BaseDropChanceInPercent = 70
+ID = "bow"
+IsDynamic = true
+```
+
+Starting with version 2.0.0 of the mod, we can also toggle, whether the drop chance should be adjusted based on the player's stockpile of the resource in question.
+This is toggled on a per-item basis using the "IsDynamic flag".
+
+We can modify the way drop chances are adjusted using these parameters in the config:
+```TOML
+dropChanceAdjustmentIntervalInSeconds = 15
+
+lostItemsBonusInPercentPoints = 30
+lostItemsThreshold = 10
+producedItemsPenaltyInPercentPoints = -20
+producedItemsThreshold = 10
+unusedItemsPenaltyInPercentPoints = -80
+unusedItemsThreshold = 50
+```
+Here, _Bonus_ and _Penalty_ settings are used to modify the final drop chance like so:
+```
+finalDropChance = baseDropChanceInpercent + lostItemsBonus + producedItemsPenalty + unusedItemsPenalty
+```
+The final drop chance is set to 0 if this operation would result in a negative value.
+
+The _threshold_ parameters define above which value the adjust goes into effect.
+Each threshold is based on yearly changes.
+So in the example above, if the player has produced more than 10 units of a given resource in the current year, the drop chance of that item would be adjusted downwards by 20% percent points.
 
 
 ***
@@ -26,4 +53,4 @@ We can then use our own data format internally to modify drop rates for each rai
 
 # Note
 The TOML parser seems to switch between a long-form format, where each table entry is listed separately, and the compact table format illustrated above, when writing to the config file. I have now idea why...
-But, either format can be read back into the game, so it seems to be irrelevant, in which format the data is saved in the config.
+But, either format can be read back into the game, so it seems to be **mostly** irrelevant, in which format the data is saved in the config.

@@ -12,7 +12,7 @@ In this article we will go over the three interactions with the main game:
 This one is very easy, thanks to the event-based architecture used by Crate Entertainment and the inclusion of [Harmony](https://github.com/pardeike/Harmony) within Melon Loader.
 
 All we have to do is [hook into](https://harmony.pardeike.net/articles/patching.html) the **OnDeath** method of the _Raider_ class of the main game and inject our loot spawning code there.
-This is done within the [RaiderPatch](https://github.com/dm-develop/RaidersDropLoot/blob/main/RaiderPatch.cs) class.
+This is done within the [RaiderPatch](https://github.com/dm-develop/RaidersDropLoot/blob/main/Patches/RaiderPatch.cs) class.
 
 # 2. Spawning loot
 Whenever a raider dies, we check query their loot table and roll for loot.

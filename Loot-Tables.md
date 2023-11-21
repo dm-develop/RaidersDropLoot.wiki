@@ -4,6 +4,9 @@ If you want them to never drop that item, set it to 0.
 
 Each entry also defines how much of the given item to spawn in the dropped resource container, so you can define, for example, that an Archer should have a 80% chance to drop 10 arrows and a 70% chance to drop their bow, the entry for that would look like this:
 ```TOML
+[RaidersDropLoot.Archer]
+RaiderType = "Archer"
+
 [[RaidersDropLoot.Archer.Table]]
 AmountInBundle = 10
 BaseDropChanceInPercent = 80

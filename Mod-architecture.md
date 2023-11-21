@@ -20,3 +20,6 @@ This is done within the [LootManager](https://github.com/dm-develop/RaidersDropL
 
 The list of items to spawn determined this way is then fed to the [ItemManager](https://github.com/dm-develop/RaidersDropLoot/blob/main/LootSystem/ItemManager.cs).
 The ItemManager then adds the requested resources to the raider isntance's stolen item inventory, so the items will be dropped on their death.
+
+# 3. Updating drop rates
+The mod periodically checks the stockpiles of different items to adjust the drop rates accordingly. See the [Loot-Tables](Loot-Tables) page for more info on this system.

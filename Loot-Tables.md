@@ -25,6 +25,7 @@ IsDynamic = true
 Note that starting with version 2.1.0, loot tables are under the [LootTables] category in the config, to improve readability.
 :exclamation:
 
+***
 
 We can also toggle, whether the drop chance should be adjusted based on the player's stockpile of the resource in question.
 This is toggled on a per-item basis using the "IsDynamic flag".

@@ -51,11 +51,12 @@ Each threshold is based on yearly changes.
 So in the example above, if the player has produced more than 10 units of a given resource in the current year, the drop chance of that item would be adjusted downwards by 20% percent points.
 
 Finally, the AdjustmentInterval parameter defines how often the player's stockpiles will be checked for loot chance adjustments.
-***
 
 :exclamation:
 Note that starting with version 2.1.0, loot scaling settings are under the [LootScaling] category in the config, to improve readability.
 :exclamation:
+
+***
 
 # A look behind the curtain (useful for other modders)
 The entries in the .cfg file are parsed by Melon Loader using the [Tomlet](https://github.com/SamboyCoding/Tomlet) TOML library and the processed within the [ConfigManager.cs](https://github.com/dm-develop/RaidersDropLoot/blob/main/ConfigManager.cs) class of the mod.

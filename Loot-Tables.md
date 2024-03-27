@@ -31,8 +31,8 @@ This is toggled on a per-item basis using the "IsDynamic flag".
 
 We can modify the way drop chances are adjusted using these parameters in the config:
 ```TOML
+[LootScaling]
 dropChanceAdjustmentIntervalInSeconds = 15
-
 lostItemsBonusInPercentPoints = 30
 lostItemsThreshold = 10
 producedItemsPenaltyInPercentPoints = -20

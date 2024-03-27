@@ -25,7 +25,7 @@ IsDynamic = true
 Note that starting with version 2.1.0, loot tables are under the [LootTables] category in the config, to improve readability.
 :exclamation:
 
-If you want to see a full config file which forces all raiders to drop 1 copy of each item on death, go [here](https://github.com/dm-develop/RaidersDropLoot/blob/main/ExampleFiles/RaidersDropLootConfig.cfg).
+:point_right: If you want to see a full config file which forces all raiders to drop 1 copy of each item on death, go [here](https://github.com/dm-develop/RaidersDropLoot/blob/main/ExampleFiles/RaidersDropLootConfig.cfg).
 ***
 
 We can also toggle, whether the drop chance should be adjusted based on the player's stockpile of the resource in question.
